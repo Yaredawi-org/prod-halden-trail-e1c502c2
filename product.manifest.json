@@ -1,0 +1,14 @@
+{
+  "product_id": "prod-halden-trail-e1c502c2",
+  "version": "v1",
+  "language": "python",
+  "rationale": "Implements automated policy enforcement for Halden Trail refunds, IT equipment loans, and hardware purchase approvals adhering strictly to stdio_jsonrpc_v1 with idempotent world calls.",
+  "build_command": null,
+  "run_command": [
+    "/usr/bin/python3",
+    "-m",
+    "src.main"
+  ],
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
+}
